@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {%load static%}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="{% static 'css/style.css' %}" class="hero">
+        <link rel="stylesheet" href="{% static 'css/category.css' %}" class="h">
+        <link rel="stylesheet" href="{% static 'css/product2.css' %}" class="casual">
+        <link rel="stylesheet" href="{% static 'css/product3.css' %}" class="sneakers">
+        <link rel="stylesheet" href="{% static 'css/product4.css' %}" class="kurta">
+        <link rel="stylesheet" href="{% static 'css/description.css' %}" class="desc">
+        <link rel="stylesheet" href="{% static 'css/product.css'%}">
+        <link rel="stylesheet" href="{% static 'css/register.css'%}">
+         <link rel="stylesheet" href="{% static 'css/login.css'%}">
+</head>
+</head>
+</head>
+</head>
+<body>
+        <header>
+        <nav>
+    <nav class="navbar">
+  <div class="logo">ShopNow🛒</div>
+  <ul class="menu">
+    <li><a href="{% url 'home' %}">Home</a></li>
+    <li><a href="{% url 'category' %}">Categories</a></li>
+    <li><a href="#">Products</a></li>
+    <li><a href="">Cart</a></li>
+    <li><a href="">Payment</a></li>
+  </ul>
+</nav>
+</header>
+{%block content%}
+{% endblock%}
+    
+</body>
+</html>

@@ -1,0 +1,11 @@
+{% extends 'main.html'%}
+{% block content%}
+<section class="login">
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="username" placeholder="Enter username">
+    <input type="password" name="password" placeholder="Enter password">
+    <button type="submit">Login</button>
+</form>
+</section>
+{%endblock%}

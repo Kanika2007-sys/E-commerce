@@ -1,0 +1,19 @@
+{% extends 'main.html'%}
+{% block content%}
+<section class="h" style="margin-top:2px;
+    padding:20px;">
+    <h1>Categories</h1>
+    <div class="grid">
+        {%for i in category%}
+        <a href="{% url 'product' i.id %}">
+        <div class="g" style="display: inline-block; margin-right: 20px;">
+        <img src="{{i.category_img.url}}" height="350" width="300">
+        <div class="b">
+            <h2>{{i.category_name}}</h2>
+        </div>
+        </div>
+        </a>
+        {%endfor%}
+    </div>
+</section>
+{%endblock%}

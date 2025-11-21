@@ -1,0 +1,23 @@
+.img{
+   margin:50px;
+   margin-top:35px;
+   padding:20px;
+   display:flex; 
+   float:left;
+   margin: right 20px;
+}
+h2{
+    margin-top: 35px;
+    padding:10px;
+}
+.button{
+    background-color: blue;
+    color:white;
+    border-radius:5px;
+    text-align:center;
+    padding:12px 24px;
+    transition:background-color 0.3s ease;
+}
+.text{
+    font-size:20px;
+}

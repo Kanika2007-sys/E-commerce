@@ -1,0 +1,42 @@
+{% extends 'main.html'%}
+
+{% block content%}
+<section class="hero">
+    <div class="image-box"><img src="static/images/1.jpg" alt="Hero Image" ></div>
+  <div class="hero-content">
+    <h1>Discover products that fit your lifestyle.</h1>
+    <p>Where Style Meets Comfort</p>
+  </div>
+</section>
+  <div class="notice-box">
+  <p class="color-change">Welcome to our store — Best deals today!</p>
+</div>
+<section style="max-width:1100px;margin:36px auto;padding:0 16px;margin:150px auto;">
+  <header style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+    <h2 style="margin:0;font-size:1.25rem">Featured & Bestsellers</h2>
+    <a href="products.html" style="text-decoration:none;background:#FAF0E6;padding:8px 12px;border-radius:8px">View All</a>
+  </header>
+
+  <div class="row">
+    <div class="card">
+      <img src="static/images/western.jpg" alt="Product 1" loading="lazy">
+      <div class="info"><strong>Western Top</strong><span>₹799</span></div>
+    </div>
+
+    <div class="card">
+      <img src="static/images/casual.jpg" alt="Product 2" loading="lazy">
+      <div class="info"><strong>Casual Wears</strong><span>₹599</span></div>
+    </div>
+
+    <div class="card">
+      <img src="static/images/sneakers.jpg" alt="Product 3" loading="lazy">
+      <div class="info"><strong>Casual Sneakers</strong><span>₹1,499</span></div>
+    </div>
+
+    <div class="card">
+      <img src="static/images/kurta.jpg" alt="Product 4" loading="lazy">
+      <div class="info"><strong>Stylish Kurta</strong><span>₹2,299</span></div>
+    </div>
+  </div>
+</section>
+{% endblock%}

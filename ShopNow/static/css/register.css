@@ -1,0 +1,29 @@
+.register {
+    display: flex;
+    flex-direction: column;
+    align-items: center;       /* Centers EVERYTHING */
+    justify-content: center;
+    margin-top: 50px;
+    text-align: left;
+}
+
+.register form {
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+
+.register form p {
+    margin-bottom: 15px;
+}
+
+.register button {
+    padding: 8px 20px;
+    cursor: pointer;
+    background-color: blue;
+    color:white;
+    border-radius:8px;
+}

@@ -1,0 +1,16 @@
+{% extends 'main.html'%}
+{% block content%}
+<section class="desc">
+    <div class="image">
+        <img src="{{dress.product_img.url}}" height="400" width="400" class="img">
+        <div class="text">
+            <h2>Product Details</h2>
+            <p><strong>Category Name:</strong>{{dress.product_category}}</p>
+            <p><strong>Product Name:</strong>{{dress.product_name}}</p>
+            <p><strong>Product Price:</strong>{{dress.product_price}}</p>
+            <p><strong>Description:</strong>{{dress.product_desc}}</p>
+            <button type="button" class="button">Add to Cart</button>
+            <button type="button" class="button">Buy Now</button>
+    </div>
+</section>
+{%endblock%}

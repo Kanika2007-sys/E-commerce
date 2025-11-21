@@ -1,0 +1,35 @@
+.login {
+    display: flex;
+    justify-content: center;    /* center horizontally */
+    align-items: center;        /* center vertically */
+    height: 80vh;               /* push to middle of page */
+}
+
+.login form {
+    display: flex;
+    flex-direction: column;     /* stack fields */
+    gap: 15px;                  /* spacing */
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    width: 300px;
+}
+
+.login input {
+    padding: 10px;
+    font-size: 14px;
+}
+
+.login button {
+    padding: 10px;
+    background: #4CAF50;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.login button:hover {
+    background: #45a049;
+}

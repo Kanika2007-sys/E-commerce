@@ -1,0 +1,23 @@
+{% extends 'main.html'%}
+{% block content%}
+    <h1 style="text-align: center;">{{g.category_name}}<h2>
+
+<div class="container">
+        {%for i in p%}
+        
+        <div class="pro">
+        <a href="{%url 'product1' i.id %}">
+        <img src="{{i.product_img.url}}" height="350" width="300">
+        <div >
+            <h2>{{i.product_name}}</h2>
+            <h3>Rs.{{i.product_price}}</h3>
+          
+        </div>
+           </a>
+             <button type="button" class="button" onclick="">Add to Cart</button>
+            <button type="button" class="button">Buy Now</button>
+        </div>
+ 
+        {%endfor%}
+</section>
+{%endblock%}

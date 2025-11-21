@@ -1,0 +1,36 @@
+.h{
+    margin: 0;
+    background:
+        linear-gradient(
+            rgba(255, 255, 255, 0.75),   /* top soft overlay */
+            rgba(255, 255, 255, 0.85)    /* bottom even softer */
+        ),
+        url("/static/images/back.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    
+}
+.g{
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+  width: 25%;
+  margin:75px;
+  border-radius: 8px;
+  text-align: center;
+  background-color:white;
+  padding:50px;
+  border:16px solid white;
+  display: flex;
+}
+
+.g:hover {
+  box-shadow: 15px 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+.b{
+  padding: 10px 16px;
+}

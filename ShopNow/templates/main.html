@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-        <link rel="stylesheet" href="{% static 'css/style.css' %}" class="hero">
+        <link rel="stylesheet" href="{% static 'css/styles.css' %}" class="hero">
         <link rel="stylesheet" href="{% static 'css/category.css' %}" class="h">
         <link rel="stylesheet" href="{% static 'css/product2.css' %}" class="casual">
         <link rel="stylesheet" href="{% static 'css/product3.css' %}" class="sneakers">
@@ -29,6 +29,20 @@
     <li><a href="#">Products</a></li>
     <li><a href="">Cart</a></li>
     <li><a href="">Payment</a></li>
+    <div class="icon">
+    <li>
+      {% if user.is_authenticated %}
+      <p>{{user.username}}</p>
+      {%else%}
+      <p>👤</p>
+      {%endif%}
+      <ul class="hover-box">
+        <li class="tooltip"><a href="{%url 'reg'%}">Register</a></li>
+      <li class="tooltip"><a href="{%url 'login'%}">Login</a></li>
+      <li class="tooltip"><a href="{%url 'logout'%}">Logout</a></li>
+    </ul>
+    </li>
+    </div>
   </ul>
 </nav>
 </header>

@@ -9,8 +9,12 @@
             <p><strong>Product Name:</strong>{{dress.product_name}}</p>
             <p><strong>Product Price:</strong>{{dress.product_price}}</p>
             <p><strong>Description:</strong>{{dress.product_desc}}</p>
+            {%if user.is_authenticated%}
             <button type="button" class="button">Add to Cart</button>
             <button type="button" class="button">Buy Now</button>
+            {%else%}
+            <p>Please Login to the Website</p>
+            {%endif%}
     </div>
 </section>
 {%endblock%}

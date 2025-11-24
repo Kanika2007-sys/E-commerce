@@ -16,3 +16,13 @@ class Product(models.Model):
     product_category=models.ForeignKey(Category,on_delete=models.CASCADE)
     product_price=models.IntegerField()
     product_desc=models.CharField(max_length=200)
+
+class Cart(models.Model):
+    user=models.ForeignKey(User,on_delete=models.CASCADE)
+    date=models.DateField()
+
+class Cart_item(models.Model):
+    cart=models.ForeignKey(Cart,on_delete=models.CASCADE)
+    pro=models.ForeignKey(Product,on_delete=models.CASCADE)
+    item_price=models.IntegerField()
+    quantity=models.IntegerField()

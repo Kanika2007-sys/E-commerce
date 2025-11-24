@@ -1,4 +1,4 @@
-from .models import Category,Product
+from .models import Category,Product,Cart,Cart_item
 from django.shortcuts import render, redirect
 from .models import User
 from .forms import RegisterForm
@@ -55,3 +55,7 @@ def login_user(request):
 def logout_user(request):
     logout(request)
     return redirect('login')
+
+def add_to_cart(request,id):
+    cart=Cart.objects.create()
+    return render(request,cart.html,)

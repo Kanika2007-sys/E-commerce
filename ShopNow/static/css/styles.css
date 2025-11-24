@@ -163,3 +163,31 @@
 }
 
  
+
+.icon{
+  position: relative; 
+  display: inline-block;
+  cursor: pointer;
+  padding: 5px;
+  border: 1px solid white;
+}
+
+.hover-box {
+  display:none;
+  position: absolute;
+  left:0%; 
+  top: 30px;
+  width: 200px;
+  height: 70px;
+  padding: 10px;
+  background-color: rgb(226, 215, 222);
+  color:black;
+  border-radius: 5px;
+  margin-right:100px;
+  list-style:none;
+}
+ 
+.icon:hover .hover-box{
+  display: block;
+}
+

@@ -10,7 +10,7 @@
             <p><strong>Product Price:</strong>{{dress.product_price}}</p>
             <p><strong>Description:</strong>{{dress.product_desc}}</p>
             {%if user.is_authenticated%}
-            <button type="button" class="button">Add to Cart</button>
+            <button type="button" class="button"><a href="{% url 'add_to_cart' dress.id %}">Cart</a></button>
             <button type="button" class="button">Buy Now</button>
             {%else%}
             <a href="{%url 'login'%}">Please Login to the Website</a>
